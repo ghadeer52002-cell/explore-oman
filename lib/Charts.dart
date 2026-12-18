@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
-import 'l10n/app_strings.dart';
+import 'l10n/app_stringss.dart';
 /// Small hand-drawn chart widgets used by the Analytics / report pages.
 /// No chart package is needed — everything is built from plain Flutter
 /// widgets and one CustomPainter each, in the app's brown palette.
